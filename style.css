@@ -1,0 +1,16 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p {
+    color:darkgoldenrod;
+    background-color: green;
+    border-style:dotted;
+    border-color:midnightblue;
+    font-size: larger;
+    font-weight: bold;
+    font-style: italic;
+}
+body {
+    background-color: cyan;
+}
